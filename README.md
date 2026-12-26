@@ -52,4 +52,4 @@ Pass raw feature matrices in training order with the same batch size. The model 
 | metrics.py | ACC, AUROC, ECE, AURC and accuracy at fixed coverage |
 | test_method.py | Evidence identities, ranking gradient boundaries and data split checks |
 
-This repository is prepared for public release. The authors can add their chosen license when publishing it.
+This repository is prepared for public release. 
